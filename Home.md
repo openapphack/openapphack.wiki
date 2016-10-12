@@ -1,8 +1,8 @@
-# OpenAppHack
+# OpenAppHack (OAH)
 
-[![Join the chat at https://gitter.im/WiproOpenSourcePractice/openapphack](https://badges.gitter.im/WiproOpenSourcePractice/openapphack.svg)](https://gitter.im/WiproOpenSourcePractice/openapphack?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/openapphack/openapphack](https://badges.gitter.im/openapphack/openapphack.svg)](https://gitter.im/openapphack/openapphack?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-Openapphack is an opensource application aggregrator.
+Openapphack(OAH) is an opensource application aggregrator.
 
 Simplifies experimenting with opensource application . OpenAppHack projects can be used for testing and rapid prototyping of opensource solutions . OpenAppHack projects can also be run on low cost RPI cluster
 
@@ -10,11 +10,11 @@ The broader purpose is to provide a simplified path for full stack developers to
 
 ### Index
 
-- [What is OpenAppHack Project?](https://github.com/WiproOpenSourcePractice/openapphack#what-is-openapphack-vm-project)
-- [Openapphack subprojects and repositories ](https://github.com/WiproOpenSourcePractice/openapphack#openapphack-subprojects-and-repositories )
- - [Openapphack Template Projects](https://github.com/WiproOpenSourcePractice/openapphack#openapphack-template-projects)
- - [Openapphack Extension Projects](https://github.com/WiproOpenSourcePractice/openapphack#openapphack-extension-projects)
-- [Openapphack PI Cluster](https://github.com/WiproOpenSourcePractice/openapphack#openapphack-pi-cluster)
+- [What is OpenAppHack Project?](https://github.com/openapphack/openapphack#what-is-openapphack-vm-project)
+- [Openapphack subprojects and repositories ](https://github.com/openapphack/openapphack#openapphack-subprojects-and-repositories )
+ - [Openapphack Template Projects](https://github.com/openapphack/openapphack#openapphack-template-projects)
+ - [Openapphack Extension Projects](https://github.com/openapphack/openapphack#openapphack-extension-projects)
+- [Openapphack PI Cluster](https://github.com/openapphack/openapphack#openapphack-pi-cluster)
 
 ### What is OpenAppHack Project?
 
@@ -44,46 +44,43 @@ Openapphack-vms/clusters leverages vagrant, ansible ,yeoman,virtualbox and docke
 
 **Openapphack core projects**
 
-[**Openapphack-shell(oah)**](https://github.com/WiproOpenSourcePractice/openapphack-shell) : Shell for openapphack.. 
+[**oah-shell(oah)**](https://github.com/openapphack/oah-shell) : Shell for openapphack.. 
 
-[**OpenAppHack-launcher(oah-app)**](): Openapphack Launcher 
+[**oah-launcher(oah-app)**](): Openapphack Launcher 
 
-[**Openapphack-stats**](https://github.com/WiproOpenSourcePractice/openapphack-stats) : The repository that will be updated periodically with test results and details from validated openapphack-vm/clusters.. 
+[**oah-stats**](https://github.com/openapphack/openapphack-stats) : The repository that will be updated periodically with test results and details from validated openapphack-vm/clusters.. 
 
-#### **Openapphack Template Projects**
+#### **Openapphack Environments**
 
-[**Openapphack-vm**](https://github.com/WiproOpenSourcePractice/openapphack-vm) : The repository from which all openapphack-xxx-vm repos are derived. 
+[**oah-vm**](https://github.com/openapphack/oah-vm) : The repository from which all oah-xxx-vm repos are derived. 
 
-[**Openapphack-cluster**](https://github.com/WiproOpenSourcePractice/openapphack-cluster) : The repository from which all openapphack-xxx-cluster repos are derived.. 
+[**oah-cluster**](https://github.com/openapphack/oah-cluster) : The repository from which all oah-xxx-cluster repos are derived.. 
 
-[**Openapphack-pi-vm**](https://github.com/WiproOpenSourcePractice/openapphack-pi-vm) : The repository from which all openapphack-xxx-pi-vm repos are derived. 
+[**oah-pi-vm**](https://github.com/openapphack/oah-pi-vm) : The repository from which all oah-xxx-pi-vm repos are derived. 
 
-[**Openapphack-pi-cluster**](https://github.com/WiproOpenSourcePractice/openapphack-pi-cluster) : The repository from which all openapphack-xxx-pi-cluster repos are derived.. 
+[**oah-pi-cluster**](https://github.com/openapphack/oah-pi-cluster) : The repository from which all oah-xxx-pi-cluster repos are derived.. 
 
-##### **Openapphack Extension Projects**
+##### **OAH Extension Projects**
 
 This includes the various git repositories 
 
-- openapphack-XXXX-launcher-plugins(oah-launcher-plugins),
-- ansible-role-openapphack-XXXX (oah-ansible-roles),
-- openapphack-XXXX-vm (oah-vms),
-- openapphack-XXXX-cluster (oah-clusters),
-- openapphack-XXXX-recipes (oah-recipes),
-- openapphack-XXXX-pi-cluster (oah-pi-clusters),
-- openapphack-XXXX-pi-vm (oah-pi-vms)
+- oah-XXXX-launcher-plugins(oah-launcher-plugins),
+- ansible-role-oah-XXXX (oah-ansible-roles),
+- oah-XXXX-vm (oah-vms),
+- oah-XXXX-cluster (oah-clusters),
+- oah-XXXX-recipes (oah-recipes),
+- oah-XXXX-pi-cluster (oah-pi-clusters),
+- oah-XXXX-pi-vm (oah-pi-vms)
 
-#### **Openapphack dev tools projects**
+#### **OAH developer tools**
 
-[**Openapphack-ansible-roles**](https://github.com/WiproOpenSourcePractice/openapphack-ansible-roles) : Repository used to organize all openapphack ansible roles . These can be used by openapphack projects, You can also add your own ansible roles that work on openapphack-vm
 
-[**Openapphack-yeoman-generators**](https://github.com/WiproOpenSourcePractice/openapphack-yeoman-generators) : Repository used to organize  all yeoman generators used by openapphack vm/clusters. You can also add your own yeoman generators that work on openapphack-vm, [more info](https://github.com/WiproOpenSourcePractice/openapphack-yeoman-generators/wiki/Openapphack-Yeoman-Generators) 
-
-[**generator-openapphack**](https://github.com/WiproOpenSourcePractice/generator-openapphack) : Yeoman generator to generate openapphack vms/clusters , would be reorganized under openapphack-tools.. 
+[**generator-oah**](https://github.com/openapphack/generator-oah) : Yeoman generator to generate openapphack vms/clusters , would be reorganized under oah-tools.. 
 
 ***
-### Openapphack PI Cluster
+### Openapphack(OAH) PI Cluster
 
-An openapphack-pi-cluster can be used to test your openapphack pi-vm/cluster projects
+An oah-pi-cluster can be used to test your OpenAppHack pi/vm/cluster projects
 
 ![Image of a DIY openapphack pi cluster](https://cloud.githubusercontent.com/assets/8347838/15924963/ab4d9504-2e52-11e6-8e04-c58c2bcb0fb2.png)
 
@@ -101,7 +98,7 @@ If you have any questions/suggestions please email to [openapphack-queries@googl
 
 #### Interested in going the extra mile : 
 
-If you want to contribute to the development of openapphack main project please do take a look at the [issues](https://github.com/WiproOpenSourcePractice/openapphack/issues)
+If you want to contribute to the development of openapphack main project please do take a look at the [issues](https://github.com/openapphack/openapphack/issues)
 
 You can get details on the branching model that will be followed [here] (http://nvie.com/posts/a-successful-git-branching-model/) , 
 
@@ -112,9 +109,9 @@ This project is licensed under the MIT open source license.
 
 ## Credits
 
-Still compiling this.. Lot of Folks to thank, we are standing on the shoulders of a lot of excellant programmers and a lot of opensource projects.
+Still compiling this.. Lot of Folks to thank, we are standing on the shoulders of a lot of excellent programmers and a lot of opensource projects.
 
-here is a [list](https://github.com/WiproOpenSourcePractice/openapphack/wiki/Opensource-Projects-that-got-us-where-we-are-,-and-keeps-us-inspired-to-do-more..).. 
+here is a [list](https://github.com/openapphack/openapphack/wiki/Opensource-Projects-that-got-us-where-we-are-,-and-keeps-us-inspired-to-do-more..).. 
 
 
 
